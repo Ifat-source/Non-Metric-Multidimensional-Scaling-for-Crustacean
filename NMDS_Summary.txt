@@ -1,0 +1,17 @@
+
+Call:
+metaMDS(comm = t(data), distance = "jaccard", k = 2, trymax = 200,      autotransform = FALSE) 
+
+global Multidimensional Scaling using monoMDS
+
+Data:     t(data) 
+Distance: jaccard 
+
+Dimensions: 2 
+Stress:     0.06310969 
+Stress type 1, weak ties
+Best solution was repeated 1 time in 20 tries
+The best solution was from try 3 (random start)
+Scaling: centring, PC rotation, halfchange scaling 
+Species: expanded scores based on ‘t(data)’ 
+
